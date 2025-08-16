@@ -1,0 +1,17 @@
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.submitButton {
+  margin-top: 1rem;
+  width: 100%;
+}
